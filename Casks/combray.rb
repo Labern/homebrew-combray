@@ -1,6 +1,6 @@
 cask "combray" do
-  version "0.15.3"
-  sha256 "44fac31b0bbfe320160d03fb5bdf6a894ef35fb2591325d390c324331b4178dc"
+  version "0.15.4"
+  sha256 "f804f47cd17b9b4e3abd6ab06d4eb36ad56d251bb215bbeb4aa99b9f4417b4f6"
   url "https://github.com/Labern/Combray/releases/download/v#{version}/Combray.pkg"
   name "Combray"
   desc "Personal archive that transcribes handwritten letters with Claude"
